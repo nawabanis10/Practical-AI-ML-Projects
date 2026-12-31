@@ -1,0 +1,15 @@
+data/
+**/data/
+*.csv
+*.pkl
+*.pt
+*.zip
+*.mp4
+*.keras
+*.joblib
+.venv/
+.env*
+__pycache__/
+.ipynb_checkpoints/
+runs/
+.DS_Store
