@@ -13,3 +13,6 @@ __pycache__/
 .ipynb_checkpoints/
 runs/
 .DS_Store
+*.jpg
+*.jpeg
+**/dataset/

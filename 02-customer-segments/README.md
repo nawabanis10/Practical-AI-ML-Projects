@@ -1,13 +1,16 @@
 # Customer segmentation
 
-Compare three K-means clusters using age, annual income and spending score. The elbow curve uses the same standardized inputs as the fitted model. Cluster numbers are arbitrary.
+[Read Python code](Customer_segmentation.py) · [View notebook with outputs](Customer_segmentation.ipynb) · [Setup](../README.md)
 
-[Open notebook](project.ipynb) · [Setup](../README.md)
+Explore three K-means segments and inspect income and spending plots. The original cluster IDs can change between runs. The elbow chart uses the unscaled table including cluster IDs, so it is not directly comparable to the scaled pipeline.
 
 ## Local inputs
 
-Place these files in this project’s `data/` folder.
+Place these files beside the notebook and run from this folder.
 
 - `customer_segmentation_dataset_5000.csv`
 
-Use CustomerID, Gender, Age, AnnualIncome and SpendingScore. The first two columns are excluded from clustering.
+![Saved notebook figure 1](result-12.png)
+
+![Saved notebook figure 2](result-14.png)
+

@@ -1,17 +1,12 @@
 # Lung cancer survey classification
 
-Compare two random forests on the same stratified split. Inspect the confusion matrix for false positives and missed cases. These are survey labels. This exercise is unsuitable for clinical decisions.
+[Read Python code](Lungs_Cancer_Classification.py) · [View notebook with outputs](Lungs_Cancer_Classification.ipynb) · [Setup](../README.md)
 
-[Open notebook](project.ipynb) · [Setup](../README.md)
+Compare a balanced random forest with a depth-limited forest on survey labels. The saved test accuracies were 50.5% and 51.83%. This is a learning exercise and is unsuitable for clinical decisions.
 
 ## Local inputs
 
-Place these files in this project’s `data/` folder.
+Place these files beside the notebook and run from this folder.
 
 - `Lungs_data.csv`
 
-Use the original numeric survey features with AGE, GENDER (M/F) and LUNG_CANCER (YES/NO). Keep sensitive rows private.
-
-## Results
-
-The baseline reached 99.96% training accuracy and 53.67% test accuracy on 600 held-out rows. The constrained model scored 53.33%. Neither result supports clinical use.

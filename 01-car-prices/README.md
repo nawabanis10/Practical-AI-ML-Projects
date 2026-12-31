@@ -1,17 +1,12 @@
 # Car price prediction
 
-Estimate price from make and model, mileage and year with one-hot encoding and linear regression. Inspect MAE and RMSE in dollars and compare predictions with held-out prices.
+[Read Python code](Car_Price_Prediction.py) · [View notebook with outputs](Car_Price_Prediction.ipynb) · [Setup](../README.md)
 
-[Open notebook](project.ipynb) · [Setup](../README.md)
+Fit a linear regression pipeline on mileage, model year and vehicle name. Enter a car at the prompt to estimate its price. The original run reported a test MAE of $1,360.06. The final cell writes a local joblib file.
 
 ## Local inputs
 
-Place these files in this project’s `data/` folder.
+Place these files beside the notebook and run from this folder.
 
 - `carvana.csv`
 
-Required columns are Name, Year, Miles and Price. The last cell writes a local pipeline file.
-
-## Results
-
-The test MAE was $1,365.60 and RMSE was $2,518.32. The higher RMSE suggests some large misses. R² was 0.852.

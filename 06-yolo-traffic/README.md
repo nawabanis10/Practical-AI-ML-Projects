@@ -1,16 +1,16 @@
 # YOLO image and video detection
 
-Inspect boxes and scores on still images and preview detections in a traffic video. The preview stops after 120 frames. Change the video path or confidence threshold to compare runs.
+[Read Python code](Image_object_detection_using_yolo.py) · [View notebook with outputs](Image_object_detection_using_yolo.ipynb) · [Setup](../README.md)
 
-[Open notebook](project.ipynb) · [Setup](../README.md)
+Run YOLOv8x on two images and a traffic video. The weights download on first use. Press **q** in the OpenCV window to stop. Use a desktop session. The Python export comments out the notebook-only pip command.
 
 ## Local inputs
 
-Place these files in this project’s `data/` folder.
+Place these files beside the notebook and run from this folder.
 
+- `dhaka_traffic.mp4`
 - `download.jpg`
 - `human.jpeg`
-- `dhaka_traffic.mp4`
-- `british_highway_traffic.mp4`
 
-The default is YOLOv8 Nano for CPU use. Weights download on first use. Switch to yolov8x.pt to match the original experiment. British highway footage is an optional alternative. Interrupt the kernel to stop early.
+![Saved notebook figure 1](result-5.png)
+
